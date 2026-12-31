@@ -1,0 +1,9 @@
+*.elf
+src/pagina.html
+testes/teste
+icones-pessoais/
+# saves e padrões são pessoais: nunca publicar
+SARC*
+*.bin
+memory.dat
+perfil.json
